@@ -1,7 +1,10 @@
-# 3caif 
+# 3caif
 
-Übungen für 1. PLF: `Uebungen/plf1*.pdf` 
-<https://graphen.theoretische-informatik.at/>
+Übungen für 1. PLF:
+
+- `Uebungen/plf1*.pdf`
+- <https://graphen.theoretische-informatik.at/>
+- <https://grafg1.spengergasse.at/graphsupply>
 
 PLF-Termine:
 
